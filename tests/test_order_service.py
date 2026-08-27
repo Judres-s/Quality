@@ -10,7 +10,7 @@ def test_creates_valid_order(
     order = order_service.create(valid_order_data)
 
     assert order["order_code"] == "ORD-001"
-
+ 
 
 def test_returns_normalized_data(
     order_service,

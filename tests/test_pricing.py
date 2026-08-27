@@ -37,7 +37,7 @@ def test_regional_shipping():
 # CP-22
 def test_national_shipping():
     assert calculate_shipping_cost("nacional", 50000) == 25000
-
+ 
 
 # CP-23
 def test_free_shipping_at_700000():
