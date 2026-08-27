@@ -18,7 +18,7 @@ def order_service(order_repository):
 def valid_order_data():
     return {
         "order_code": "ORD-001",
-        "customer_name": " Daniela ",
+        "customer_name": " Quiroga ",
         "zone": " LOCAL ",
         "unit_price": 10000,
         "quantity": 5,

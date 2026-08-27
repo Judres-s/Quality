@@ -18,7 +18,7 @@ def test_returns_normalized_data(
 ):
     order = order_service.create(valid_order_data)
 
-    assert order["customer_name"] == "Daniela"
+    assert order["customer_name"] == "Quiroga"
     assert order["product_code"] == "ABC"
     assert order["zone"] == "local"
 

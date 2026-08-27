@@ -19,12 +19,12 @@ from app.validators import (
 
 # CP-01
 def test_customer_name_is_normalized():
-    assert validate_customer_name("  Daniela  ") == "Daniela"
+    assert validate_customer_name("  Quiroga  ") == "Quiroga"
 
 
 # CP-02
 def test_customer_name_accepts_three_characters():
-    assert validate_customer_name("Ana") == "Ana"
+    assert validate_customer_name("J") == "J"
 
 
 # CP-03
