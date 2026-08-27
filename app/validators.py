@@ -40,7 +40,7 @@ def validate_unit_price(unit_price: float) -> float:
 
 def validate_quantity(quantity: int) -> int:
     if quantity < 1 or quantity > 20:
-        raise InvalidQuantityError(
+        raise InvalidQuantityError( 
             "Quantity must be between 1 and 20"
         )
 

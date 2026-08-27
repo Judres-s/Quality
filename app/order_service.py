@@ -3,7 +3,7 @@ from app.exceptions import DuplicateOrderError
 from app.pricing import (
     calculate_discount,
     calculate_order_total,
-    calculate_shipping_cost,
+    calculate_shipping_cost, 
     calculate_subtotal,
 )
 
